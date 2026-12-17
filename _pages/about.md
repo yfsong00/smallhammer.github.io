@@ -22,6 +22,11 @@ My research asks how systems can locate and use the right information efficientl
 
 Publications
 ===
+<strong><font style = "color:#1f57b8">MemCredit: Reinforcement Learning for Memory-Based Search Agents via Retained-State Credit Assignment</font></strong><br />
+<strong>Yifan Song</strong>, Zhicheng Yang, Yihong Luo, Jing Tang<br />
+The Fifteenth International Conference on Learning Representations (ICLR2027)<br />
+[[Paper]](https://openreview.net/pdf?id=K8g604h9hG)) [[Code]](https://github.com/yfsong00/MemCredit)
+
 <strong><font style = "color:#1f57b8">Breaking the Noise Cascade: A Tri-Stage Denoising Retrieval Framework for Robust GraphRAG</font></strong><br />
 <strong>Yifan Song</strong>, Xingjian Tao, Changan Liu, Zhicheng Yang, Jing Tang<br />
 The 43rd IEEE International Conference on Data Engineering (ICDE2027)<br />
@@ -83,7 +88,7 @@ Zhicheng Yang, Zhijiang Guo, <strong>Yifan Song</strong>, Minrui Xu, Yongxin Wan
 Experience
 ===
 * <div>Research Fellow, Prof. Siqiang Luo's Group, Nanyang Technological University, 2026.8-date</div>
-* <div>Researcher, Advaita Labs, 2026.6-2026.8</div> 
+* <div>Researcher, Advaita Lab, 2026.6-2026.9</div> 
 * <div>Visiting Student, Prof. Siqiang Luo's Group, Nanyang Technological University, 2026.1-2026.4</div> 
 * <div>Internship, Tencent Lightspeed & Quantum Studios Group, 2019.6-2019.9</div> 
 * <div>Research Assistant, SEU MOE Key Lab, 2019.9-2022.6</div> 
